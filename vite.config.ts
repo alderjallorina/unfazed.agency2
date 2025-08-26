@@ -5,6 +5,7 @@ import path from 'path'
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react()],
+  base: '/unfazed.agency2/',
   css: {
     postcss: './postcss.config.cjs',
   },
